@@ -51,7 +51,7 @@ clawhub install floor-plan-beautifier-dach
 clawhub install makler-persona-dach
 
 # Oder das gesamte Bundle manuell installieren
-git clone https://github.com/immostage/dach-immobilien-profi.git
+git clone https://github.com/LarryWalkerDEV/dach-immobilien-profi.git
 cp -r dach-immobilien-profi/* ~/.openclaw/skills/
 ```
 
